@@ -2,14 +2,10 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 import App from "./App";
-import { VoteProvider } from "./context/VoteContext";
-import "./styles.css";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
-  <BrowserRouter>
-    <VoteProvider>
-      <App />
-    </VoteProvider>
+  <BrowserRouter basename="/voting-app">
+    <App />
   </BrowserRouter>
 );
