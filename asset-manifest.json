@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/voting-app/static/js/main.790788bf.js",
+    "index.html": "/voting-app/index.html",
+    "main.790788bf.js.map": "/voting-app/static/js/main.790788bf.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.790788bf.js"
+  ]
+}
